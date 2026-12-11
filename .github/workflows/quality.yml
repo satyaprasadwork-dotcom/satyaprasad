@@ -19,6 +19,6 @@ jobs:
         run: |
           node --check assets/js/site.js
           node --check assets/js/pages.js
-          node --check assets/js/consent.js
+          node --check assets/js/analytics.js
       - name: Validate HTML metadata, internal links and sitemap
         run: node scripts/check-site.mjs
