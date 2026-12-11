@@ -11,7 +11,7 @@ A static portfolio and publication space covering professional experience, ten b
 - `assets/css/pages.css`: accessible layouts for supporting pages
 - `assets/js/site.js`: homepage interaction logic
 - `assets/js/pages.js`: supporting-page theme toggle
-- `assets/js/analytics.js`: Google Analytics loader, included on every page
+- `assets/js/analytics.js`: Google Analytics, Microsoft Clarity and Google AdSense loaders
 - `about.html`, `projects.html`, `insights.html`: informational pages
 - `insights/*.html`: original articles, with illustrative scenarios clearly marked
 - `privacy.html`, `terms.html`: data-use disclosures and site terms
@@ -20,9 +20,9 @@ A static portfolio and publication space covering professional experience, ten b
 
 ## Analytics and privacy
 
-Google Analytics (`G-K44B9PCZ16`) loads on every page visit. The site no longer displays an analytics consent banner or stores a tracking preference. Microsoft Clarity and Google AdSense scripts are not loaded. The website also requests Google Fonts and Amazon book-cover images; these external resources are described in the privacy policy.
+Google Analytics (`G-K44B9PCZ16`), Microsoft Clarity (`yz9non0rsk`) and Google AdSense (`ca-pub-7937216909291905`) load on every page visit. The site does not display an analytics choice banner or store a tracking preference. The website also requests Google Fonts and Amazon book-cover images; these external resources are described in the privacy policy.
 
-Google AdSense is not currently loaded by the site. If advertising is reintroduced, configure an appropriate certified CMP before serving personalised ads in regions where Google requires it. Review hosting access logs and privacy claims against the actual hosting configuration.
+Google requires publishers to use a Google-certified CMP integrated with the IAB TCF when serving personalised ads to users in the EEA, UK and Switzerland. Cookie or identifier consent can also be required for non-personalised ads where local law requires it. This site does not include a CMP, so check AdSense regional ad-serving requirements before relying on personalised ads. Microsoft Clarity uses limited, no-cookie tracking in regions where its consent mode is enabled until it receives a valid consent signal. Review hosting access logs and privacy claims against the actual hosting configuration. See [Google's AdSense consent requirements](https://support.google.com/adsense/answer/13554116?hl=en), [Google's ad types and consent notes](https://support.google.com/adsense/answer/9007336/personalised-and-non-personalised-ads), and [Microsoft Clarity Consent Mode](https://learn.microsoft.com/en-us/clarity/setup-and-installation/consent-mode).
 
 ## Deployment and QA
 
@@ -30,7 +30,7 @@ Publish the `main` branch through the configured host. Verify https://satyaprasa
 
 For local testing, use `python3 -m http.server 8000` and open `http://localhost:8000` (opening local files directly may not behave like production).
 
-Checklist: responsive widths, dark/light mode, carousel arrows/pause/keyboard, Google Analytics page loading, external link checks, structured-data validation, mobile speed, Search Console indexing, Bing verification and ads.txt status.
+Checklist: responsive widths, dark/light mode, carousel arrows/pause/keyboard, Google Analytics/Clarity/AdSense loading, external link checks, structured-data validation, mobile speed, Search Console indexing, Bing verification, ads.txt status and regional CMP configuration.
 
 ## Contact
 
