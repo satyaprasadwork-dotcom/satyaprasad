@@ -12,7 +12,10 @@ A static portfolio and publication space covering professional experience, ten b
 - `assets/js/site.js`: homepage interaction logic
 - `assets/js/pages.js`: supporting-page theme toggle
 - `assets/js/analytics.js`: Google Analytics, Microsoft Clarity and Google AdSense loaders
-- `about.html`, `projects.html`, `insights.html`: informational pages
+- `about.html`, `projects.html`, `insights.html`, `stories.html`: informational and publication pages
+- `story.html`: shared story-series and episode reader template
+- `assets/js/stories-data.js`: the story library; add published series and episode content here
+- `assets/js/stories.js`: story-card pagination and the shared episode reader
 - `insights/*.html`: original articles, with illustrative scenarios clearly marked
 - `privacy.html`, `terms.html`: data-use disclosures and site terms
 - `sitemap.xml`, `robots.txt`, `ads.txt`: discovery and publisher declarations
@@ -35,3 +38,8 @@ Checklist: responsive widths, dark/light mode, carousel arrows/pause/keyboard, G
 ## Contact
 
 satyaprasadwork@gmail.com
+
+
+## Adding a story series
+
+Add an object to `window.STORY_LIBRARY` in `assets/js/stories-data.js`. Give it a lowercase, hyphenated `slug`, `title`, `summary`, optional `genre` and `coverLabel`, and a `published: true` flag. Add each installment under `episodes` with its own `slug`, `title`, `summary`, optional `readingMinutes`, and `content` blocks. Content blocks use `type: "paragraph"`, `"heading"` or `"quote"` and a `text` value. The Stories page lays out three cards per row on desktop and shows nine series per page. Every series and episode uses the same `story.html` template.
