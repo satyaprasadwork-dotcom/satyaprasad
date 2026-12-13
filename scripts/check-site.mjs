@@ -3,7 +3,7 @@ import path from 'node:path';
 import assert from 'node:assert/strict';
 import {fileURLToPath} from 'node:url';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
-const pages=['index.html','about.html','projects.html','insights/from-requests-to-releases.html','insights/evaluating-ai-features.html','privacy.html','terms.html'];
+const pages=['index.html','about.html','projects.html','insights/from-requests-to-releases.html','insights/evaluating-ai-features.html','privacy.html','terms.html','stories.html'];
 let count=0;
 function exists(p){return fs.existsSync(path.join(root,p));}
 for (const file of pages) {
@@ -24,14 +24,15 @@ for (const file of pages) {
     if(!url)continue;
     const resolved=url.startsWith('/')?url.slice(1):path.posix.join(path.posix.dirname(file),url);
     assert(!resolved.includes('..'),'Unsafe relative link: '+raw);
-    const candidate=resolved.endsWith('/')?resolved+'index.html':resolved;
-    assert(exists(candidate),'Broken internal '+raw+' in '+file+' (looked for '+candidate+')');
+    const candidates=resolved===''?['index.html']:(resolved.endsWith('/')?[resolved+'index.html']:[resolved,resolved+'.html']);
+    const candidate=candidates.find(exists);
+    assert(candidate,'Broken internal '+raw+' in '+file+' (looked for '+candidates.join(' or ')+')');
     count++;
   }
 }
 const sitemap=fs.readFileSync(path.join(root,'sitemap.xml'),'utf8');
 for(const file of pages){
- const rel=file==='index.html'?'':file;
+ const rel=file==='index.html'?'':file.replace(/\.html$/,'');
  assert(sitemap.includes('<loc>https://satyaprasad.com/'+rel+'</loc>'),'Page not in sitemap: '+file);
 }
 const ads=fs.readFileSync(path.join(root,'ads.txt'),'utf8');
