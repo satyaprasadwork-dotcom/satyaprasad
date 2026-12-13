@@ -96,3 +96,10 @@
 .stories-shell .story-grid .story-card .story-card-body{justify-content:flex-start;gap:8px;min-height:0;padding:18px}
 .stories-shell .story-grid .story-card .story-card-title{font-size:clamp(1.3rem,2.2vw,1.65rem);line-height:1.12;color:var(--ink);text-decoration:none}
 .stories-shell .story-grid .story-card .story-card-summary{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
+
+
+/* Keep the square card's cover and story text inside the same tile. */
+.stories-shell .story-grid>.story-card:only-child .story-cover{flex:0 0 40%;min-height:140px}
+.stories-shell .story-grid>.story-card:only-child .story-card-body{justify-content:flex-start;gap:7px;min-height:0;padding:16px}
+.stories-shell .story-grid>.story-card:only-child .story-card-title{font-size:clamp(1.15rem,1.8vw,1.35rem);line-height:1.12;color:var(--ink);text-decoration:none}
+.stories-shell .story-grid>.story-card:only-child .story-card-summary{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden;font-size:.84rem;line-height:1.45}
