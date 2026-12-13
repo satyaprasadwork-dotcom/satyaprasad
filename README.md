@@ -19,6 +19,7 @@ A static portfolio and publication space covering professional experience, ten b
 - `insights/*.html`: original articles, with illustrative scenarios clearly marked
 - `privacy.html`, `terms.html`: data-use disclosures and site terms
 - `sitemap.xml`, `robots.txt`, `ads.txt`: discovery and publisher declarations
+- `.htaccess`: Apache/LiteSpeed HTTPS and canonical-host redirects, security headers and compression when supported
 - `assets/images/`: carousel imagery; HEIC files require conversion to JPEG/WebP for broad browser support
 
 ## Analytics and privacy
