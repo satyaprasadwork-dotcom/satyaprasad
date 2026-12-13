@@ -24,7 +24,7 @@ for (const file of pages) {
     if(!url)continue;
     const resolved=url.startsWith('/')?url.slice(1):path.posix.join(path.posix.dirname(file),url);
     assert(!resolved.includes('..'),'Unsafe relative link: '+raw);
-    const candidates=resolved.endsWith('/')?[resolved+'index.html']:[resolved,resolved+'.html'];
+    const candidates=resolved===''?['index.html']:(resolved.endsWith('/')?[resolved+'index.html']:[resolved,resolved+'.html']);
     const candidate=candidates.find(exists);
     assert(candidate,'Broken internal '+raw+' in '+file+' (looked for '+candidates.join(' or ')+')');
     count++;
