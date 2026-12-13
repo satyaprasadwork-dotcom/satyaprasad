@@ -1,0 +1,29 @@
+# Apache/LiteSpeed rules for satyaprasad.com.
+# Other hosting platforms may ignore this file.
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+
+# Redirect HTTP to HTTPS, including when TLS terminates at a trusted proxy.
+RewriteCond %{HTTPS} !=on
+RewriteCond %{HTTP:X-Forwarded-Proto} !https [NC]
+RewriteRule ^ https://satyaprasad.com%{REQUEST_URI} [R=301,L]
+
+# Keep the canonical host consistent with the site's canonical URLs.
+RewriteCond %{HTTP_HOST} ^www\.satyaprasad\.com$ [NC]
+RewriteRule ^ https://satyaprasad.com%{REQUEST_URI} [R=301,L]
+</IfModule>
+
+<IfModule mod_headers.c>
+Header always set X-Content-Type-Options "nosniff"
+Header always set Referrer-Policy "strict-origin-when-cross-origin"
+Header always set X-Frame-Options "SAMEORIGIN"
+Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+</IfModule>
+
+# Compress text-based responses when both required Apache modules are enabled.
+<IfModule mod_deflate.c>
+  <IfModule mod_filter.c>
+    AddOutputFilterByType DEFLATE text/html text/plain text/css application/javascript application/json image/svg+xml
+  </IfModule>
+</IfModule>
