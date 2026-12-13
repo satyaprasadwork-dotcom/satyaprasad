@@ -17,6 +17,7 @@ A static portfolio and publication space covering professional experience, ten b
 - `assets/js/stories-data.js`: the story library; add published series and episode content here
 - `assets/js/stories.js`: story-card pagination and the shared episode reader
 - `privacy.html`, `terms.html`: data-use disclosures and site terms
+- `insights/*.html`: existing essays, available by direct link
 - `sitemap.xml`, `robots.txt`, `ads.txt`: discovery and publisher declarations
 - `.htaccess`: Apache/LiteSpeed HTTPS and canonical-host redirects, security headers and compression when supported
 - `assets/images/`: carousel imagery; HEIC files require conversion to JPEG/WebP for broad browser support
