@@ -1242,5 +1242,452 @@ window.STORY_LIBRARY = [
         ]
       }
     ]
+  },
+  {
+    "slug": "the-sky-beyond-your-window",
+    "title": "The Sky Beyond Your Window",
+    "summary": "Ren Akiyama has loved Hina Tachibana for years, but Hina’s heart is turning toward Sōma Fujii. As the three make a short film for their final school festival, Ren begins building a portfolio for an animation program in Montreal—and learns to leave for a future he chose, not only a heartbreak he wants to escape.",
+    "genre": "High-school romance",
+    "coverLabel": "Beyond the Window",
+    "published": true,
+    "updated": "Complete · 10 episodes",
+    "episodes": [
+      {
+        "slug": "the-window-he-always-drew",
+        "title": "The Window He Always Drew",
+        "summary": "A final-year film project brings Ren, Hina, and Sōma together—and shows Ren where Hina’s attention naturally goes.",
+        "readingMinutes": 3,
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "The classroom window had three different skies, depending on the time of day. In the morning it was pale and almost empty. After lunch, the glass caught the gingko trees in a bright, trembling reflection. At the end of school, it turned gold. I had drawn all three versions in the back of my notebook."
+          },
+          {
+            "type": "paragraph",
+            "text": "Hina Tachibana found the sketches on a Monday afternoon. She sat beside me and turned the pages slowly, as if the drawings might disappear if she moved too quickly. “You make our classroom look like somewhere people would choose to remember,” she said."
+          },
+          {
+            "type": "paragraph",
+            "text": "I had been waiting years for her to say something like that. I answered, “It’s just the light.” She smiled. “You always say that when you don’t want to take credit.”"
+          },
+          {
+            "type": "paragraph",
+            "text": "Hina was writing a short film for the school festival. She wanted to tell a small story about two people waiting for a train in the rain. She asked if I would paint the backgrounds. Before I could answer, Sōma Fujii came in with a little recorder in his hand. He had joined the film club that spring, mostly to collect sounds for the music he made."
+          },
+          {
+            "type": "paragraph",
+            "text": "“Listen to this,” he said. He played the sound of rain on the station roof, then the ding of a crossing signal and the distant brakes of a train. Hina leaned toward the speaker. Her eyes brightened. “That’s exactly what I imagined.”"
+          },
+          {
+            "type": "paragraph",
+            "text": "I watched them listen to the same sound. Hina laughed at the quiet part where Sōma had captured someone’s umbrella turning inside out. He laughed too. I turned back to my drawing and made the window brighter than it had been."
+          },
+          {
+            "type": "paragraph",
+            "text": "On my way home, I told myself I was happy she had found a film she wanted to make. That was true. It just wasn’t the only true thing."
+          }
+        ]
+      },
+      {
+        "slug": "the-name-in-the-margin",
+        "title": "The Name in the Margin",
+        "summary": "Hina shares the feeling she has been keeping to herself. Ren discovers how much of his own hope he had hidden inside their friendship.",
+        "readingMinutes": 3,
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "Hina and I met in the library after school to plan the film. She spread her script across the table and marked the parts where the characters should stay quiet. She had always been good at writing silence. When we were younger, she could sit beside me for a whole train ride without making me fill it."
+          },
+          {
+            "type": "paragraph",
+            "text": "A folded note slipped from her notebook. I picked it up before I saw the name in the margin: Sōma. Under it, Hina had written, “Ask him if he wants to record the river path.” She took the page from my hand, cheeks pink."
+          },
+          {
+            "type": "paragraph",
+            "text": "“You like him,” I said. I tried to make it sound like a question."
+          },
+          {
+            "type": "paragraph",
+            "text": "Hina looked down at the script. “I think I do. He notices little things. The way the train station sounds different after the last announcement. The way my stories change when someone really listens.” She pressed her palm flat against the paper. “I don’t know if he feels the same.”"
+          },
+          {
+            "type": "paragraph",
+            "text": "I wanted to say that I had noticed those things too. I wanted to remind her I had been there through every version of every story. Instead, I asked whether she wanted me to paint the river path in the evening or at dawn."
+          },
+          {
+            "type": "paragraph",
+            "text": "“Dawn,” she said. “It should feel like the characters could still choose something different.”"
+          },
+          {
+            "type": "paragraph",
+            "text": "That night I opened my old sketchbooks. Hina appeared in the corners of more pages than I remembered: holding a paper cup, reading under the school stairwell, asleep against the train window. I had drawn her for years and called it practice."
+          },
+          {
+            "type": "paragraph",
+            "text": "I turned to a clean page and drew the river path without anyone in it. For the first time, I tried to imagine what I wanted the picture to say."
+          }
+        ]
+      },
+      {
+        "slug": "a-city-on-the-other-side",
+        "title": "A City on the Other Side",
+        "summary": "An overseas animation program makes Ren consider a future that does not revolve around the person he loves.",
+        "readingMinutes": 3,
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "The art room door was open during lunch. A new poster had been pinned beside the sink: a one-year animation foundation program in Montreal, with a scholarship for international students. The sample paintings showed rooftops under snow, a bakery window glowing at dusk, a blue apartment building with a single yellow light."
+          },
+          {
+            "type": "paragraph",
+            "text": "I had been drawing backgrounds since middle school. I knew how to make a street feel lonely without making it empty. I knew how to paint the orange square of a kitchen window so you could almost hear dishes being washed inside. I had never told anyone I wanted to study it seriously."
+          },
+          {
+            "type": "paragraph",
+            "text": "Ms. Kuroda, our art teacher, noticed me reading the poster. “You’ve got enough work for an application,” she said. “You only need to decide you’re allowed to send it.”"
+          },
+          {
+            "type": "paragraph",
+            "text": "At home I opened the program page on my laptop. The application asked for ten portfolio pieces, a short statement, and an interview in English. The tuition looked impossible until I found the scholarship details. I wrote the deadline in my planner, then shut the computer."
+          },
+          {
+            "type": "paragraph",
+            "text": "Hina messaged me about the festival film. She wanted to know if I could meet Sōma and her at the river path on Saturday to plan the backgrounds. I typed yes, erased it, then typed: “I can come for an hour. I have an application to work on after.”"
+          },
+          {
+            "type": "paragraph",
+            "text": "She replied with a surprised smile and a thumbs-up. Nothing in her message changed. Still, seeing the word “application” on my screen felt like opening a door and finding a city on the other side."
+          },
+          {
+            "type": "paragraph",
+            "text": "I printed the requirements and placed them beside my sketchbook. The next morning, I started drawing the first portfolio piece: not our classroom window, not Hina, but the narrow street behind my apartment just before sunrise."
+          }
+        ]
+      },
+      {
+        "slug": "the-sound-between-frames",
+        "title": "The Sound Between Frames",
+        "summary": "Working on the film reveals the easy rhythm between Hina and Sōma. Ren starts making art for his own reasons.",
+        "readingMinutes": 3,
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "The river path looked different in person than it did in Hina’s script. She had imagined a smooth curve with reeds on both sides. In real life there was a vending machine, a cracked bench, and a row of apartment balconies that caught the wind."
+          },
+          {
+            "type": "paragraph",
+            "text": "“Keep the vending machine,” Sōma said. “It gives the scene a place to pause.” He held his recorder near the water and waited for a bicycle to pass. Hina stood beside him, watching the level bars move on the tiny screen."
+          },
+          {
+            "type": "paragraph",
+            "text": "“You really can hear where a scene wants to go,” she said."
+          },
+          {
+            "type": "paragraph",
+            "text": "Sōma shrugged, but he was smiling. “The sound usually gets there first.”"
+          },
+          {
+            "type": "paragraph",
+            "text": "I opened my sketchbook and started mapping the path. Their conversation continued behind me, not secret, just not meant for me. I had spent years believing the closeness between Hina and me was a kind of promise. I began to understand that a promise only exists when both people make it."
+          },
+          {
+            "type": "paragraph",
+            "text": "When we reviewed the drawings, Hina chose the one where the vending machine light reflected in a puddle. Sōma played a recording of the rain against its metal side. The picture and sound fit together so naturally that everyone went quiet."
+          },
+          {
+            "type": "paragraph",
+            "text": "“That’s it,” Hina said. “That’s the moment.”"
+          },
+          {
+            "type": "paragraph",
+            "text": "I felt the familiar ache, then something underneath it: pride. The scene worked because all three of us had brought something different. I didn’t need Hina to choose me for my work to matter."
+          },
+          {
+            "type": "paragraph",
+            "text": "That evening, I spent two hours painting the street behind my apartment. I used the exact blue I had seen in the sky at dawn. No one had asked for it. That was why I wanted to finish it."
+          }
+        ]
+      },
+      {
+        "slug": "an-honest-answer",
+        "title": "An Honest Answer",
+        "summary": "Ren stops hiding behind the film project and tells Hina how he feels. Her answer hurts, but it gives them both a truthful place to stand.",
+        "readingMinutes": 3,
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "The film club’s draft screening ended with everyone talking over the credits. Hina and Sōma argued about whether the last scene should end on the train doors or on the empty platform. They were both laughing by the time they reached the hallway."
+          },
+          {
+            "type": "paragraph",
+            "text": "A first-year student asked if Hina and I were dating. Hina answered before I could. “We’re close friends.” She said it gently, as if she were protecting something. I realized I had been waiting for that sentence to mean more than it did."
+          },
+          {
+            "type": "paragraph",
+            "text": "I asked her to walk with me to the covered passage between the art building and the library. The sky had turned grey. A bell rang somewhere across campus."
+          },
+          {
+            "type": "paragraph",
+            "text": "“I’ve liked you since our first year,” I said. “I kept thinking if I stayed close enough, one day I’d stop being just your friend. That wasn’t fair to you, and it hasn’t been honest of me.”"
+          },
+          {
+            "type": "paragraph",
+            "text": "Hina didn’t look away. “Ren, I care about you. You’re one of the people I trust most. But I don’t feel the same way. I think I like Sōma.”"
+          },
+          {
+            "type": "paragraph",
+            "text": "The answer was quiet. It still landed with the weight of something final."
+          },
+          {
+            "type": "paragraph",
+            "text": "“Thank you for telling me clearly,” I said. My voice sounded steadier than I felt. “I need a little space. Not because you did anything wrong. I need to stop treating every ordinary day with you like it might change the answer.”"
+          },
+          {
+            "type": "paragraph",
+            "text": "Hina’s eyes shone. “I’m sorry I didn’t know.”"
+          },
+          {
+            "type": "paragraph",
+            "text": "“You don’t have to apologize for not loving me.”"
+          },
+          {
+            "type": "paragraph",
+            "text": "We walked back separately. On the train, I watched our reflections appear and disappear in the dark window. I didn’t send her a message to make sure she was okay. For the first time, I let the silence belong to me."
+          }
+        ]
+      },
+      {
+        "slug": "the-parts-he-kept",
+        "title": "The Parts He Kept",
+        "summary": "With a little distance from Hina, Ren discovers how much of his time and attention he can give back to himself.",
+        "readingMinutes": 3,
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "The week after I confessed, I stopped waiting outside Hina’s classroom. I still attended the film meetings, but I left when my part was done. I didn’t answer every late message immediately. It was a small change from the outside. Inside, it felt like pulling a thread out of a knot."
+          },
+          {
+            "type": "paragraph",
+            "text": "At first, I worried she would think I was angry. Then I worried she would not notice at all. Both thoughts made me want to check my phone. I kept it in my bag and opened my portfolio instead."
+          },
+          {
+            "type": "paragraph",
+            "text": "Ms. Kuroda reviewed the ten paintings I had chosen. She didn’t praise the best ones first. She asked why every picture seemed to be waiting for someone."
+          },
+          {
+            "type": "paragraph",
+            "text": "I looked again. A train platform with one empty bench. A kitchen light at midnight. A classroom after the last person had left. “I guess I paint places before something happens,” I said."
+          },
+          {
+            "type": "paragraph",
+            "text": "“Then let something happen,” she replied. She suggested I add a street in the morning, with someone opening a shop, and a city bus carrying people to work. Not a grand event. Just life continuing."
+          },
+          {
+            "type": "paragraph",
+            "text": "I spent Saturday drawing my neighborhood. The bakery owner lifted the metal shutter. An old man watered a planter. Two students ran for the bus, laughing at their own lateness. I painted them without trying to make them symbols."
+          },
+          {
+            "type": "paragraph",
+            "text": "Hina sent one message about the film’s revised timing. I answered with the details she needed. She wrote back, “Thanks. I hope your portfolio is going well.”"
+          },
+          {
+            "type": "paragraph",
+            "text": "I typed, “It is,” and meant it. I didn’t add a question to keep the conversation alive. Then I returned to the painting and gave the bus driver a face."
+          }
+        ]
+      },
+      {
+        "slug": "if-you-mean-it-say-it",
+        "title": "If You Mean It, Say It",
+        "summary": "Sōma asks Ren to speak honestly. Ren refuses to turn his feelings into a reason for Hina to choose, and Sōma finally finds his own words.",
+        "readingMinutes": 3,
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "Sōma found me in the editing room after the rest of the club had gone home. He had the festival film open on the computer, paused on the river scene I had painted."
+          },
+          {
+            "type": "paragraph",
+            "text": "“I know you like Hina,” he said. There was no accusation in his voice. He sounded as if he had been carrying the sentence around and wanted to set it down."
+          },
+          {
+            "type": "paragraph",
+            "text": "“I told her.”"
+          },
+          {
+            "type": "paragraph",
+            "text": "“And?”"
+          },
+          {
+            "type": "paragraph",
+            "text": "“She likes you.”"
+          },
+          {
+            "type": "paragraph",
+            "text": "Sōma looked back at the screen. “I don’t want to make things worse for you.”"
+          },
+          {
+            "type": "paragraph",
+            "text": "“You don’t have to make a decision for me. And you don’t have to pretend you don’t care about her.”"
+          },
+          {
+            "type": "paragraph",
+            "text": "He rubbed the bridge of his nose. “I keep thinking if I say it and she says no, I’ll have ruined the friendship.”"
+          },
+          {
+            "type": "paragraph",
+            "text": "“She already told me the truth. It hurt, but now I know where I stand. Give her the same chance.”"
+          },
+          {
+            "type": "paragraph",
+            "text": "He was quiet for a long time. Then he closed the editing program and put the recorder in his bag. “I’ll talk to her tomorrow.”"
+          },
+          {
+            "type": "paragraph",
+            "text": "The next afternoon, I saw them near the shoe lockers. They were speaking softly. Hina held her school bag with both hands; Sōma kept glancing toward the floor. I didn’t hear their words, and I didn’t need to."
+          },
+          {
+            "type": "paragraph",
+            "text": "When they looked up, Hina waved. I waved back. The ache was still there, but it no longer felt like a secret I had to protect."
+          }
+        ]
+      },
+      {
+        "slug": "the-film-in-the-rain",
+        "title": "The Film in the Rain",
+        "summary": "The school festival gives their film its first audience. Ren’s artwork is seen, and Hina and Sōma decide to begin something together.",
+        "readingMinutes": 3,
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "The festival arrived with rain. Students ran between buildings carrying paper signs over their heads. Our film club’s screening room was a spare classroom with black curtains taped over the windows and a projector that clicked whenever the image changed."
+          },
+          {
+            "type": "paragraph",
+            "text": "Before the screening, Hina found me by the door. “I wanted to say thank you,” she said. “The backgrounds made the film feel like a place I’ve actually been.”"
+          },
+          {
+            "type": "paragraph",
+            "text": "“That’s what I hoped they’d do.”"
+          },
+          {
+            "type": "paragraph",
+            "text": "Sōma was already inside checking the speakers. He had built the soundtrack from the noises of our neighborhood: a crossing signal, the river path, the bakery shutter, rain striking the vending machine. The small sounds made the painted scenes feel lived in."
+          },
+          {
+            "type": "paragraph",
+            "text": "When the film ended, the room stayed dark for half a second longer than it needed to. Then people clapped. I heard someone whisper that the station scene looked real. I looked at the screen, where the last frame held on the empty platform and the pale strip of morning beyond it."
+          },
+          {
+            "type": "paragraph",
+            "text": "Afterward, Hina and Sōma stepped outside beneath the covered walkway. I saw them from the classroom door, close enough to speak but not touching. Sōma said something. Hina nodded, then answered. When she smiled, she looked relieved."
+          },
+          {
+            "type": "paragraph",
+            "text": "She told me later that they had decided to try being together. “I’m happy for you,” I said. The words didn’t erase what I felt, but they were still true."
+          },
+          {
+            "type": "paragraph",
+            "text": "Ms. Kuroda handed me an envelope. My portfolio had passed the first review for the Montreal program. I would have an interview the following week."
+          },
+          {
+            "type": "paragraph",
+            "text": "Outside, rain slid down the windows in thin silver lines. I thought about the film, the scholarship, and the place I had been trying not to imagine. For once, the future didn’t look like an empty platform."
+          }
+        ]
+      },
+      {
+        "slug": "a-ticket-with-his-name",
+        "title": "A Ticket with His Name",
+        "summary": "Ren’s interview turns into an acceptance. Hina asks whether he is leaving to escape her, and he has to answer without hiding behind either explanation.",
+        "readingMinutes": 3,
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "The interview was over a video call in the school art room. I had practiced describing my paintings in English until the words sounded like they belonged to someone else. The panel asked why I painted ordinary streets. I said a background should give a character somewhere to exist, even when the character is not in the frame."
+          },
+          {
+            "type": "paragraph",
+            "text": "Three days later, the acceptance email arrived. I read it once, then again from the beginning. The program had offered me a partial scholarship. My parents read it over my shoulder. My mother hugged me before I knew what to say."
+          },
+          {
+            "type": "paragraph",
+            "text": "I told Hina after school. She listened without interrupting, then asked, “Are you leaving because of me?”"
+          },
+          {
+            "type": "paragraph",
+            "text": "I wanted to give her an answer that made me sound brave. Instead, I told the truth. “At first, I thought leaving would make the hurt stop. Maybe some part of me still wants to get away from it. But that isn’t why I applied anymore.”"
+          },
+          {
+            "type": "paragraph",
+            "text": "I showed her the new paintings: the morning bakery, the bus stop, the station near my house. “I want to learn how to make places people can step into. I want to do this even if you had never been part of the story.”"
+          },
+          {
+            "type": "paragraph",
+            "text": "Hina looked at the drawings for a long moment. “I’m going to miss you.”"
+          },
+          {
+            "type": "paragraph",
+            "text": "“I’ll miss you too.”"
+          },
+          {
+            "type": "paragraph",
+            "text": "She started to say something else, then stopped. I didn’t ask her to finish. We both knew missing someone was not the same thing as choosing them."
+          },
+          {
+            "type": "paragraph",
+            "text": "We walked toward the station with a little space between us. I carried the acceptance letter in my bag. It felt less like a ticket out and more like a ticket with my name on it."
+          }
+        ]
+      },
+      {
+        "slug": "the-sky-beyond-your-window",
+        "title": "The Sky Beyond Your Window",
+        "summary": "On graduation day, Ren says goodbye to the place where he waited for Hina—and leaves for Montreal to build the life he has been drawing toward.",
+        "readingMinutes": 3,
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "Graduation day came with clear weather. Our classroom windows were open, and the curtains lifted whenever the wind moved through. Hina sat beside Sōma during the ceremony. When the principal called our names, we stood one by one and crossed the stage beneath the soft scrape of chairs."
+          },
+          {
+            "type": "paragraph",
+            "text": "After the photos, our class filled the hallway with signatures and promises to keep in touch. Hina found me near the art room. She held a small envelope. Inside was a printed frame from the film: the station at dawn, with the morning light I had painted across the platform."
+          },
+          {
+            "type": "paragraph",
+            "text": "“I wanted you to have the scene you made,” she said. “It feels different now that I know you’re going to make more of them.”"
+          },
+          {
+            "type": "paragraph",
+            "text": "I thanked her and gave her a postcard from the Montreal program. I had drawn its logo in the corner, then crossed it out and painted a small blue window instead. “When I find a place worth drawing, I’ll send you a picture.”"
+          },
+          {
+            "type": "paragraph",
+            "text": "“I’d like that.” She looked at me carefully. “Ren, I’m sorry I can’t give you what you wanted.”"
+          },
+          {
+            "type": "paragraph",
+            "text": "“I know. I’m glad you told me the truth.” I meant it, though the words still hurt around the edges."
+          },
+          {
+            "type": "paragraph",
+            "text": "Sōma waited for her by the front gate. He nodded to me, and I nodded back. There was no rivalry left between us. Only three people heading toward different lives."
+          },
+          {
+            "type": "paragraph",
+            "text": "At the airport, my parents stood beside me until the boarding announcement. I carried two bags, my portfolio, and the old sketchbook with Hina’s name in its margins. I didn’t throw it away. I didn’t need to erase who I had been in order to become someone else."
+          },
+          {
+            "type": "paragraph",
+            "text": "Montreal was colder than I expected. In my small room, a square of sky appeared beyond the window between the brick buildings. I opened my sketchbook to a blank page and began painting the light."
+          },
+          {
+            "type": "paragraph",
+            "text": "For years, I had drawn windows because I was waiting for someone to look through them. This time, I painted what was on the other side."
+          }
+        ]
+      }
+    ]
   }
 ];
