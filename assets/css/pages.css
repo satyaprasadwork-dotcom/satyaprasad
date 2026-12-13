@@ -79,7 +79,7 @@
 .stories-shell .story-catalog{padding-top:0;border:0;margin:0}
 .stories-shell .story-section-head{margin-bottom:10px}
 .stories-shell .story-grid{margin-top:10px}
-.stories-shell .story-grid>.story-card:only-child{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr)}
+.stories-shell .story-grid>.story-card:only-child{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr)}
 .stories-shell .story-grid>.story-card:only-child .story-cover{min-height:250px}
 .stories-shell .story-grid>.story-card:only-child .story-card-body{justify-content:center;padding:clamp(24px,3vw,40px)}
 .stories-shell .story-grid>.story-card:only-child .story-card-title{font-size:clamp(2rem,4vw,3rem)}
