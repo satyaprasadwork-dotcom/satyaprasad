@@ -68,3 +68,22 @@
 .episode-step{display:flex;gap:18px;flex-wrap:wrap;justify-content:flex-end}
 @media(max-width:900px){.story-grid,.episode-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:620px){.story-grid,.episode-grid{grid-template-columns:1fr}.story-section-head{align-items:flex-start;flex-direction:column;gap:7px}.story-cover{min-height:140px}.episode-nav{align-items:flex-start;flex-direction:column}.episode-step{justify-content:flex-start}}
+
+
+/* Keep the story library compact and use the full row for a single series. */
+.stories-shell.page-shell{min-height:0;padding:clamp(28px,3vw,42px) 0 58px}
+.stories-shell .page-head{padding-bottom:24px;margin-bottom:18px}
+.stories-shell .page-head .eyebrow{margin-bottom:10px}
+.stories-shell .page-head h1{font-size:clamp(2.8rem,6vw,4.8rem);margin:0 0 14px}
+.stories-shell .page-head .page-lede{max-width:85ch;font-size:clamp(1rem,1.5vw,1.2rem);line-height:1.45;margin:0}
+.stories-shell .story-catalog{padding-top:0;border:0;margin:0}
+.stories-shell .story-section-head{margin-bottom:10px}
+.stories-shell .story-grid{margin-top:10px}
+.stories-shell .story-grid>.story-card:only-child{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr)}
+.stories-shell .story-grid>.story-card:only-child .story-cover{min-height:250px}
+.stories-shell .story-grid>.story-card:only-child .story-card-body{justify-content:center;padding:clamp(24px,3vw,40px)}
+.stories-shell .story-grid>.story-card:only-child .story-card-title{font-size:clamp(2rem,4vw,3rem)}
+@media(max-width:620px){
+  .stories-shell .story-grid>.story-card:only-child{grid-template-columns:1fr}
+  .stories-shell .story-grid>.story-card:only-child .story-cover{min-height:140px}
+}
