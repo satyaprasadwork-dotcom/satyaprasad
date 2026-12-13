@@ -87,3 +87,12 @@
   .stories-shell .story-grid>.story-card:only-child{grid-template-columns:1fr}
   .stories-shell .story-grid>.story-card:only-child .story-cover{min-height:140px}
 }
+
+
+/* Square story cards with a plain, readable card link. */
+.stories-shell .story-grid .story-card{grid-column:auto;aspect-ratio:1/1;min-height:0;color:var(--ink);text-decoration:none}
+.stories-shell .story-grid>.story-card:only-child{grid-column:auto;display:flex;flex-direction:column;grid-template-columns:none;aspect-ratio:1/1;min-height:0}
+.stories-shell .story-grid .story-card .story-cover{flex:0 0 40%;min-height:140px}
+.stories-shell .story-grid .story-card .story-card-body{justify-content:flex-start;gap:8px;min-height:0;padding:18px}
+.stories-shell .story-grid .story-card .story-card-title{font-size:clamp(1.3rem,2.2vw,1.65rem);line-height:1.12;color:var(--ink);text-decoration:none}
+.stories-shell .story-grid .story-card .story-card-summary{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}

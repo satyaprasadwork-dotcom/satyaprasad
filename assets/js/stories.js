@@ -15,13 +15,31 @@
     return node;
   }
   function safe(value){return typeof value==='string'?value:''}
+  function decodeRoutePart(value){try{return decodeURIComponent(value||'')}catch(error){return value||''}}
+  function storyRouteParams(){
+    var params=new URLSearchParams(window.location.search);
+    var parts=window.location.pathname.split('/').filter(Boolean);
+    if(parts[0]==='stories'&&parts[1]){
+      params.set('story',decodeRoutePart(parts[1]));
+      if(parts[2])params.set('episode',decodeRoutePart(parts[2]));else params.delete('episode');
+    }
+    return params;
+  }
+  function setStoryCanonical(story,episode){
+    var path='/stories/'+encodeURIComponent(story.slug)+(episode?'/'+encodeURIComponent(episode.slug):'');
+    var url=window.location.origin+path;
+    var canonical=document.querySelector('link[rel="canonical"]');
+    if(canonical)canonical.href=url;
+    var ogUrl=document.querySelector('meta[property="og:url"]');
+    if(ogUrl)ogUrl.content=url;
+  }
   function link(href,className,text){
     var node=el('a',className,text);
     node.href=href;
     return node;
   }
-  function storyHref(story){return '/story.html?story='+encodeURIComponent(story.slug)}
-  function episodeHref(story,episode){return storyHref(story)+'&episode='+encodeURIComponent(episode.slug)}
+  function storyHref(story){return '/stories/'+encodeURIComponent(story.slug)}
+  function episodeHref(story,episode){return storyHref(story)+'/'+encodeURIComponent(episode.slug)}
   function coverHue(slug){
     var value=0;
     for(var i=0;i<slug.length;i++)value=(value*31+slug.charCodeAt(i))%360;
@@ -118,10 +136,11 @@
   }
   function renderStory(){
     if(!storyView)return;
-    var params=new URLSearchParams(window.location.search);
+    var params=storyRouteParams();
     var slug=params.get('story')||'';
     var episodeSlug=params.get('episode')||'';
     var story=library.find(function(item){return item.slug===slug});
+    if(story)setStoryCanonical(story,null);
     storyView.replaceChildren();
     if(!story){
       pageHead.hidden=true;
@@ -129,7 +148,7 @@
       missing.appendChild(el('p','eyebrow','Story unavailable'));
       missing.appendChild(el('h1','', 'This story is not available.'));
       missing.appendChild(el('p','', 'Choose a story from the library to see its episodes.'));
-      missing.appendChild(link('/stories.html','page-button','Browse stories'));
+      missing.appendChild(link('/stories','page-button','Browse stories'));
       storyView.appendChild(missing);
       document.title='Story unavailable | Satya Prasad';
       return;
@@ -174,6 +193,7 @@
       document.title='Episode unavailable | Satya Prasad';
       return;
     }
+    setStoryCanonical(story,episode);
     var episodeLabel='Episode '+String(episodeIndex+1).padStart(2,'0');
     header.appendChild(el('p','eyebrow',safe(story.title)+' · '+episodeLabel));
     header.appendChild(el('h1','',safe(episode.title)||episodeLabel));
