@@ -12,11 +12,10 @@ A static portfolio and publication space covering professional experience, ten b
 - `assets/js/site.js`: homepage interaction logic
 - `assets/js/pages.js`: supporting-page theme toggle
 - `assets/js/analytics.js`: Google Analytics, Microsoft Clarity and Google AdSense loaders
-- `about.html`, `projects.html`, `insights.html`, `stories.html`: informational and publication pages
+- `about.html`, `projects.html`, `stories.html`: informational and publication pages
 - `story.html`: shared story-series and episode reader template
 - `assets/js/stories-data.js`: the story library; add published series and episode content here
 - `assets/js/stories.js`: story-card pagination and the shared episode reader
-- `insights/*.html`: original articles, with illustrative scenarios clearly marked
 - `privacy.html`, `terms.html`: data-use disclosures and site terms
 - `sitemap.xml`, `robots.txt`, `ads.txt`: discovery and publisher declarations
 - `.htaccess`: Apache/LiteSpeed HTTPS and canonical-host redirects, security headers and compression when supported
