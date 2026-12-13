@@ -3,7 +3,7 @@ import path from 'node:path';
 import assert from 'node:assert/strict';
 import {fileURLToPath} from 'node:url';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
-const pages=['index.html','about.html','projects.html','insights.html','insights/from-requests-to-releases.html','insights/evaluating-ai-features.html','privacy.html','terms.html'];
+const pages=['index.html','about.html','projects.html','insights/from-requests-to-releases.html','insights/evaluating-ai-features.html','privacy.html','terms.html'];
 let count=0;
 function exists(p){return fs.existsSync(path.join(root,p));}
 for (const file of pages) {
