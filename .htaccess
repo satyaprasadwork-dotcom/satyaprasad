@@ -21,7 +21,7 @@ Header always set X-Frame-Options "SAMEORIGIN"
 Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
 
 # Revalidate pages and text assets so recent story edits show up promptly.
-<FilesMatch "\\.(html|css|js)$">
+<FilesMatch "\.(html|css|js)$">
   Header set Cache-Control "no-cache, max-age=0, must-revalidate"
 </FilesMatch>
 </IfModule>
